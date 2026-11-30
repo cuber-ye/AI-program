@@ -1,0 +1,19 @@
+# 创建 .gitignore 文件
+@"
+# 依赖目录
+node_modules/
+
+# 环境变量（含 API Key！）
+.env
+.env.local
+.env.*.local
+
+# 构建产物
+dist/
+dist-ssr/
+
+# 编辑器
+.vscode/
+.idea/
+*.log
+"@ | Out-File -FilePath .gitignore -Encoding utf8
