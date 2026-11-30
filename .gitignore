@@ -1,9 +1,7 @@
-# 创建 .gitignore 文件
-@"
 # 依赖目录
 node_modules/
 
-# 环境变量（含 API Key！）
+# 环境变量（含 API Key！绝对不能提交）
 .env
 .env.local
 .env.*.local
@@ -15,5 +13,10 @@ dist-ssr/
 # 编辑器
 .vscode/
 .idea/
+
+# 日志文件
 *.log
-"@ | Out-File -FilePath .gitignore -Encoding utf8
+
+# 系统文件
+.DS_Store
+Thumbs.db
